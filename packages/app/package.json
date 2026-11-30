@@ -12,7 +12,7 @@
     "@club-league/utils": "*",
     "@expo/vector-icons": "^13.0.0",
     "@nandorojo/heroicons": "^0.3.0",
-    "@react-native-segmented-control/segmented-control": "^2.5.8",
+    "@react-native-segmented-control/segmented-control": "^2.5.9",
     "@react-navigation/native": "~6.1.18",
     "classnames": "^2.5.1",
     "expo-router": "^2.0.15",
