@@ -5046,13 +5046,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@react-native-segmented-control/segmented-control@npm:^2.5.9":
-  version: 2.6.1
-  resolution: "@react-native-segmented-control/segmented-control@npm:2.6.1"
+"@react-native-segmented-control/segmented-control@npm:^2.6.0":
+  version: 2.8.0
+  resolution: "@react-native-segmented-control/segmented-control@npm:2.8.0"
   peerDependencies:
     react: ">=16.0"
     react-native: ">=0.62"
-  checksum: 10c0/fe2a035cecb9e4e86d61bcd7d5a81cee603e7dfe7972e97e241af93f1ff99b6e7596c04e8e13a5e91f32624a5abd5e353e46ca8ae7391e9ff605fad5c9201069
+  checksum: 10c0/5ffb500c0374b6f553d28177077fffcc8d040afb2e6064630fbf4bd6fb19ec8635b54ba7b3249375ee7eb76ee7058acdd9dfe045fd723c8aa0fb4eaf8a2a683b
   languageName: node
   linkType: hard
 
@@ -6346,7 +6346,7 @@ __metadata:
     "@club-league/utils": "npm:*"
     "@expo/vector-icons": "npm:^13.0.0"
     "@nandorojo/heroicons": "npm:^0.3.0"
-    "@react-native-segmented-control/segmented-control": "npm:^2.5.9"
+    "@react-native-segmented-control/segmented-control": "npm:^2.6.0"
     "@react-navigation/native": "npm:~6.1.18"
     classnames: "npm:^2.5.1"
     expo-router: "npm:^2.0.15"
