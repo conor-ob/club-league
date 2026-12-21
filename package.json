@@ -9,10 +9,10 @@
     "packages/*"
   ],
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
-    "@types/react": "^18.3.31",
-    "railway": "^3.17.0",
-    "turbo": "^2.11.13",
+    "@biomejs/biome": "2.6.11",
+    "@types/react": "^18.3.32",
+    "railway": "^3.22.1",
+    "turbo": "^2.11.14",
     "typescript": "^5.9.3"
   },
   "scripts": {
@@ -27,9 +27,9 @@
   },
   "resolutions": {
     "@types/node": "^26.6.12",
-    "metro": "~0.88.0",
-    "metro-resolver": "~0.88.0",
-    "remove-flow-types-loader/flow-remove-types": "^2.343.0"
+    "metro": "~0.88.2",
+    "metro-resolver": "~0.88.2",
+    "remove-flow-types-loader/flow-remove-types": "^2.346.0"
   },
   "nohoist": [
     "**/expo-router",
