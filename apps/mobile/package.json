@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "@babel/core": "^7.29.19",
-    "@types/react": "^18.3.32",
+    "@types/react": "^18.3.33",
     "tailwindcss": "^3.4.19",
     "typescript": "^5.9.3"
   },
