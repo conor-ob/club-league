@@ -2626,10 +2626,10 @@ __metadata:
   resolution: "@club-league/graphql@workspace:packages/graphql"
   dependencies:
     "@graphql-codegen/cli": "npm:^8.0.0"
-    "@graphql-codegen/client-preset": "npm:^7.0.0"
+    "@graphql-codegen/client-preset": "npm:^7.0.1"
     "@graphql-codegen/introspection": "npm:^7.0.0"
     "@graphql-codegen/schema-ast": "npm:^7.0.0"
-    "@graphql-codegen/typescript": "npm:^7.0.1"
+    "@graphql-codegen/typescript": "npm:^7.0.2"
     "@graphql-codegen/typescript-resolvers": "npm:^7.0.1"
     graphql: "npm:^16.15.0"
   languageName: unknown
@@ -3535,7 +3535,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@graphql-codegen/client-preset@npm:^7.0.0":
+"@graphql-codegen/client-preset@npm:^7.0.0, @graphql-codegen/client-preset@npm:^7.0.1":
   version: 7.0.1
   resolution: "@graphql-codegen/client-preset@npm:7.0.1"
   dependencies:
@@ -3684,7 +3684,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@graphql-codegen/typescript@npm:^7.0.1":
+"@graphql-codegen/typescript@npm:^7.0.1, @graphql-codegen/typescript@npm:^7.0.2":
   version: 7.0.2
   resolution: "@graphql-codegen/typescript@npm:7.0.2"
   dependencies:
@@ -7849,7 +7849,7 @@ __metadata:
     "@biomejs/biome": "npm:2.6.11"
     "@types/react": "npm:^18.3.33"
     railway: "npm:^3.23.1"
-    turbo: "npm:^2.11.15"
+    turbo: "npm:^2.11.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
   linkType: soft
@@ -16136,7 +16136,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"turbo@npm:^2.11.15":
+"turbo@npm:^2.11.16":
   version: 2.11.17
   resolution: "turbo@npm:2.11.17"
   dependencies:
