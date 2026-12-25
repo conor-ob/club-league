@@ -11,7 +11,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
     "@types/react": "^18.3.33",
-    "railway": "^3.24.0",
+    "railway": "^3.26.0",
     "turbo": "^2.11.17",
     "typescript": "^5.9.3"
   },
@@ -29,7 +29,7 @@
     "@types/node": "^26.6.12",
     "metro": "~0.88.2",
     "metro-resolver": "~0.88.2",
-    "remove-flow-types-loader/flow-remove-types": "^2.347.0"
+    "remove-flow-types-loader/flow-remove-types": "^2.348.0"
   },
   "nohoist": [
     "**/expo-router",
