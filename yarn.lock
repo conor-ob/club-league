@@ -33,7 +33,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@apollo/client@npm:^4.3.11":
+"@apollo/client@npm:^4.3.12":
   version: 4.3.12
   resolution: "@apollo/client@npm:4.3.12"
   dependencies:
@@ -401,7 +401,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/core@npm:^7.29.20":
+"@babel/core@npm:^7.29.21":
   version: 7.29.21
   resolution: "@babel/core@npm:7.29.21"
   dependencies:
@@ -2639,7 +2639,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@club-league/mobile@workspace:apps/mobile"
   dependencies:
-    "@babel/core": "npm:^7.29.20"
+    "@babel/core": "npm:^7.29.21"
     "@expo-google-fonts/inter": "npm:^0.4.3"
     "@types/react": "npm:^18.3.33"
     app: "npm:*"
@@ -6842,7 +6842,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "app@workspace:packages/app"
   dependencies:
-    "@apollo/client": "npm:^4.3.11"
+    "@apollo/client": "npm:^4.3.12"
     "@club-league/config": "npm:*"
     "@club-league/graphql": "npm:*"
     "@club-league/utils": "npm:*"
