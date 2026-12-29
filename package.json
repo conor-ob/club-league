@@ -29,7 +29,7 @@
     "@types/node": "^26.6.12",
     "metro": "~0.88.2",
     "metro-resolver": "~0.88.2",
-    "remove-flow-types-loader/flow-remove-types": "^2.349.0"
+    "remove-flow-types-loader/flow-remove-types": "^2.350.0"
   },
   "nohoist": [
     "**/expo-router",
