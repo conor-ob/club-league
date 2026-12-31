@@ -2712,7 +2712,7 @@ __metadata:
     remove-flow-types-loader: "npm:^1.1.0"
     setimmediate: "npm:^1.0.5"
     tailwindcss: "npm:^3.4.19"
-    tsdown: "npm:^0.23.11"
+    tsdown: "npm:^0.23.12"
     tsx: "npm:^4.23.16"
     typescript: "npm:^5.9.3"
   languageName: unknown
@@ -9621,10 +9621,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"flow-estree@npm:0.353.0":
-  version: 0.353.0
-  resolution: "flow-estree@npm:0.353.0"
-  checksum: 10c0/d5163ffd2cec3e2b7b059050f9ee2225a86d90e1665b706b31ff6373b7684e69ee34397a044c812ccdf350e6a8117f483853c0e196b911576616219d67536562
+"flow-estree@npm:0.354.0":
+  version: 0.354.0
+  resolution: "flow-estree@npm:0.354.0"
+  checksum: 10c0/6837bc99c2920130b3ddf25876ea356cbf63e1cdfeba11ab736b94f636484193ddf7d03d2a91cf409c26eaa65f700a614a56df04c88ffaf8d5d2976e9b9c7344
   languageName: node
   linkType: hard
 
@@ -9651,28 +9651,28 @@ __metadata:
   languageName: node
   linkType: hard
 
-"flow-parser@npm:^0.353.0":
-  version: 0.353.0
-  resolution: "flow-parser@npm:0.353.0"
+"flow-parser@npm:^0.354.0":
+  version: 0.354.0
+  resolution: "flow-parser@npm:0.354.0"
   dependencies:
-    flow-estree: "npm:0.353.0"
-  checksum: 10c0/a4454b1b1ef0d8553a56604f01b785bb6527ccae29266531126c19b13dcc683c65609f178d14894bf77b24e938749d079c7cededb8e35aade6625d0e00daf2fb
+    flow-estree: "npm:0.354.0"
+  checksum: 10c0/9a9d745718464a829004b7765f4e71a06f3eec55b6af1fbb7d15ae5b9e6170eeed9e3e539dd5effa3342e03ff76e4a77de7367c4b700e5f94f14da7a94ac2ca7
   languageName: node
   linkType: hard
 
-"flow-remove-types@npm:^2.351.0":
-  version: 2.353.0
-  resolution: "flow-remove-types@npm:2.353.0"
+"flow-remove-types@npm:^2.353.0":
+  version: 2.354.0
+  resolution: "flow-remove-types@npm:2.354.0"
   dependencies:
     flow-enums-runtime: "npm:^0.0.6"
-    flow-parser: "npm:^0.353.0"
+    flow-parser: "npm:^0.354.0"
     pirates: "npm:^3.0.2"
     source-map-support: "npm:^0.5.21"
     vlq: "npm:^0.2.1"
   bin:
     flow-node: flow-node
     flow-remove-types: flow-remove-types
-  checksum: 10c0/4a0fd968f5286caf480ea8e447dda149aae68cf388c412c427cb024f94c8a78aa35c0a039004e55666e57a463334cd93361cec7db88b479535f982b5fb6321c9
+  checksum: 10c0/eaa875d0c5b0bbe0f1bb811b87438e6c2e580abd733b55c0085bf827239b0619000d5f1c13f74c1f2964e1b5a78b301ae9b704fdabd68935163fa253e8681cad
   languageName: node
   linkType: hard
 
@@ -15905,7 +15905,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tinyexec@npm:^1.5.1":
+"tinyexec@npm:^1.6.0":
   version: 1.6.0
   resolution: "tinyexec@npm:1.6.0"
   checksum: 10c0/cd9b07f8a620e7bca73baf5afb4bbddb3e8c8472de52d80340f7e2fd2f52d63b1f8e0d2960e9756f246692bbcbb2afae5ab094192c527f8b6e9129ba9a65125c
@@ -16047,9 +16047,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"tsdown@npm:^0.23.11":
-  version: 0.23.12
-  resolution: "tsdown@npm:0.23.12"
+"tsdown@npm:^0.23.12":
+  version: 0.23.13
+  resolution: "tsdown@npm:0.23.13"
   dependencies:
     cac: "npm:^7.1.1"
     defu: "npm:^6.1.7"
@@ -16060,15 +16060,15 @@ __metadata:
     picomatch: "npm:^4.0.7"
     rolldown: "npm:~1.6.0"
     rolldown-plugin-dts: "npm:^0.31.3"
-    tinyexec: "npm:^1.5.1"
+    tinyexec: "npm:^1.6.0"
     tinyglobby: "npm:^0.2.17"
     tinyps: "npm:^0.5.2"
     unconfig-core: "npm:^7.5.0"
     verkit: "npm:^0.5.0"
   peerDependencies:
     "@arethetypeswrong/core": ^0.18.1
-    "@tsdown/css": 0.23.12
-    "@tsdown/exe": 0.23.12
+    "@tsdown/css": 0.23.13
+    "@tsdown/exe": 0.23.13
     "@vitejs/devtools": "*"
     publint: ^0.3.8
     tsx: "*"
@@ -16096,7 +16096,7 @@ __metadata:
       optional: true
   bin:
     tsdown: ./dist/run.mjs
-  checksum: 10c0/e0883ada66b4b773ade0a22ece65f06b1ec275f67c4d3b324c6b3d24eef83c7e860b9d70f3b7137d3276fe862635c22df2cb702766771bcc35d79cb6f5c91962
+  checksum: 10c0/e4dffead6aa37ec7332dc84fcb18386ce14812f194b00fe73512312393c2ea51022ecaebb2cf0fe550eb53e15a538d2331ac5cb560395518df08a9907a4e0577
   languageName: node
   linkType: hard
 
